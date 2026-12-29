@@ -49,6 +49,10 @@ python verify.py SALA-SATD
 
 The comments are not included. Java: https://github.com/gssi/SALA-SATD, based on Maldonado et al. (2017). C++: CppSATD, https://doi.org/10.5281/zenodo.15562944 (CC BY 4.0); its labels are in `predictions/cpp_seeds.json`.
 
+## Archive
+
+Archived on Zenodo: https://doi.org/10.5281/zenodo.25760145
+
 ## Use of AI
 
 The experiments, code and analysis were done with the help of Claude (Anthropic).
